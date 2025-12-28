@@ -11,7 +11,7 @@ Each task folder contains:
 
 ## 📊 Task Overview
 
-### 🔹 Task 1: Data Cleaning
+### 🔹 Task 1: Data Cleaning & Preprocessing
 - Removed irrelevant columns
 - Handled missing and inconsistent values
 - Standardized text and numerical formats
@@ -21,9 +21,9 @@ Each task folder contains:
 - Identified patterns and trends
 - Derived insights using summary statistics and visualizations
 
-### 🔹 Task 3: Statistical Analysis
-- Applied descriptive statistics
-- Interpreted measures like mean, median, variance, and correlation
+### 🔹 Task 3: Time-Series Analysis
+- Applied Time-Series Manipulation
+- Analyze trend and seasonality in time-series data and build a forecasting model
 
 ### 🔹 Task 4: Hypothesis Testing
 - Performed **Chi-Square Test**, **Z-Test**, and **T-Test**
